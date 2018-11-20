@@ -1,4 +1,4 @@
-
+Функция для вывода успеваемости
 void printArr(int n, int m, int* arr[]){
 	
     for (int i = 0; i < n; i++)
