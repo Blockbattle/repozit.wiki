@@ -1,10 +1,10 @@
 void printArr(int n, int m, int* arr[])
 {
 	
-for (int i = 0; i < n; i++)
+        for (int i = 0; i < n; i++)
 	{
 		
-int k = 0;
+                int k = 0;
 
 		for (int j = 0; j < m; j++)
 		{
